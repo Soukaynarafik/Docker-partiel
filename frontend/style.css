@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #333;
+    font-size: 2.5em;
+}
+
+.ajout-tache {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#nouvelleTache {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #764ba2;
+}
+
+.filtres {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filtres button {
+    flex: 1;
+    background: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.filtres button:hover {
+    background: #667eea;
+    color: white;
+}
+
+#listeTaches {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.tache {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #f8f9fa;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-left: 4px solid #667eea;
+}
+
+.tache.terminee {
+    opacity: 0.7;
+    border-left-color: #28a745;
+}
+
+.tache.terminee .texte-tache {
+    text-decoration: line-through;
+}
+
+.checkbox {
+    margin-right: 15px;
+    transform: scale(1.2);
+}
+
+.texte-tache {
+    flex: 1;
+    font-size: 16px;
+}
+
+.supprimer {
+    background: #dc3545;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.supprimer:hover {
+    background: #c82333;
+}
+
+.statistiques {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.statistiques p {
+    color: #333;
+    margin: 0;
+}

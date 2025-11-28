@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gestionnaire de Tâches</h1>
+        </header>
+
+        <div class="ajout-tache">
+            <input type="text" id="nouvelleTache" placeholder="Entrez une nouvelle tâche...">
+            <button onclick="ajouterTache()">Ajouter</button>
+        </div>
+
+        <div class="filtres">
+            <button onclick="filtrerTaches('toutes')">Toutes</button>
+            <button onclick="filtrerTaches('actives')">Actives</button>
+            <button onclick="filtrerTaches('terminees')">Terminées</button>
+        </div>
+
+        <ul id="listeTaches"></ul>
+
+        <div class="statistiques">
+            <p>Total: <span id="total">0</span> | 
+               Actives: <span id="actives">0</span> | 
+               Terminées: <span id="terminees">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
